@@ -43,7 +43,7 @@
 - **Database:** `if0_43767402_pictniq`
 - **Tabel Utama:** `orders`
 
-> Catatan keamanan: Jangan menyimpan kredensial sensitif secara terbuka di repository publik; gunakan konfigurasi terpisah/variabel lingkungan bila proyek dikembangkan lebih lanjut.
+
 
 ---
 
