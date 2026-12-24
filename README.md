@@ -23,7 +23,7 @@
 ---
 
 ## 🔗 Tautan Penting
-- **Website Live (InfinityFree):** [http://depictniqland.ifree.page](http://depictniqland.ifree.page)
+- **Website Link (InfinityFree):** [http://depictniqland.ifree.page](http://depictniqland.ifree.page)
 - **Video Dokumentasi YouTube:** [Tonton Dokumentasi Pictniq Land](https://youtu.be/GANTI_LINK_YOUTUBE_KAMU)
 
 ---
