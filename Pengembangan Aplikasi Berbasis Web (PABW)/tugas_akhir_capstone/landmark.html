@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landmark Dunia - Pictniq Land</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="main-header">
+    <div class="header-brand">
+      <span>Selamat Datang Di</span>
+      <img src="img/pictniqtitle.png" alt="Pictniq Land" class="brand-title-img">
+    </div>
+    <div class="subtitle">Sensasi Piknik Sambil Keliling Dunia</div>
+  </div>
+
+  <div class="banner" id="bannerArea">
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142144.jpg')">
+      <img class="bg-img crop-atas" src="img/IMG_20260707_142144.jpg" alt="Wisata 1">
+    </div>
+    <div class="banner-item" onclick="openModal('img/image.png')">
+      <img class="bg-img crop-tengah" src="img/image.png" alt="Wisata 2">
+    </div>
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142147.jpg')">
+      <img class="bg-img crop-bawah" src="img/IMG_20260707_142147.jpg" alt="Wisata 3">
+    </div>
+    <img class="banner-logo-img" id="bannerLogo" src="img/pictniqteks.png" alt="Logo Pictniq Land">
+  </div>
+
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImg">
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Beranda</a>
+    <a href="about.html">TENTANG KAMI</a>
+    <a href="landmark.html" class="active">LANDMARK DUNIA</a>
+    <a href="tiket.php">TIKET &amp; JAM BUKA</a>
+    <a href="gallery.html">GALERI FOTO</a>
+  </nav>
+
+  <section class="section-card">
+    <div class="section-header">
+      <span class="section-badge">Keliling Dunia Sehari</span>
+      <h1>Landmark Dunia di Pictniq Land</h1>
+      <p>Pilih zona di bawah, lalu klik kartu untuk melihat gambar lebih besar.</p>
+    </div>
+
+    <div class="landmark-filter" id="landmarkFilter">
+      <button type="button" class="filter-btn active" data-zone="all">Semua</button>
+      <button type="button" class="filter-btn" data-zone="eropa">Eropa</button>
+      <button type="button" class="filter-btn" data-zone="asia">Asia &amp; Sunset</button>
+    </div>
+
+    <div class="landmark-grid" id="landmarkGrid">
+      <!-- Baris 1 (3 kartu awal) -->
+      <article class="landmark-card" data-zone="eropa" onclick="openModal('img/IMG_20260707_142144.jpg')">
+        <img src="img/IMG_20260707_142144.jpg" alt="Zona Klasik Eropa">
+        <div class="landmark-body">
+          <span class="landmark-tag">Eropa</span>
+          <h3>Zona Klasik Eropa</h3>
+          <p>Nuansa arsitektur klasik dengan latar perbukitan Patuk.</p>
+          <div class="landmark-meta">Spot foto utama &bull; Pagi &amp; Sore</div>
+        </div>
+      </article>
+
+      <article class="landmark-card" data-zone="eropa" onclick="openModal('img/image.png')">
+        <img src="img/image.png" alt="Gerbang & Plaza">
+        <div class="landmark-body">
+          <span class="landmark-tag">Eropa</span>
+          <h3>Gerbang &amp; Plaza</h3>
+          <p>Spot foto favorit yang luas dan nyaman buat rombongan.</p>
+          <div class="landmark-meta">Akses mudah &bull; Keluarga &amp; Grup</div>
+        </div>
+      </article>
+
+      <article class="landmark-card" data-zone="asia" onclick="openModal('img/IMG_20260707_142147.jpg')">
+        <img src="img/IMG_20260707_142147.jpg" alt="Dek Panorama Senja">
+        <div class="landmark-body">
+          <span class="landmark-tag">Asia &amp; Sunset</span>
+          <h3>Dek Panorama Senja</h3>
+          <p>Spot terbaik menikmati matahari terbenam di Jogja.</p>
+          <div class="landmark-meta">Golden hour &bull; 16.30–18.30 WIB</div>
+        </div>
+      </article>
+
+      <!-- Baris 2 (3 kartu tambahan) -->
+      <article class="landmark-card" data-zone="asia" onclick="openModal('img/IMG_20260707_142150.jpg')">
+        <img src="img/IMG_20260707_142150.jpg" alt="Taman Piknik World">
+        <div class="landmark-body">
+          <span class="landmark-tag">Asia &amp; Sunset</span>
+          <h3>Taman Piknik World</h3>
+          <p>Area santai dengan matras dan dekorasi tematik yang estetik.</p>
+          <div class="landmark-meta">Ramah anak &bull; Area teduh</div>
+        </div>
+      </article>
+
+      <article class="landmark-card" data-zone="eropa" onclick="openModal('img/IMG_20260707_142241 (1).jpg')">
+        <img src="img/IMG_20260707_142241 (1).jpg" alt="Courtyard & Walkway">
+        <div class="landmark-body">
+          <span class="landmark-tag">Eropa</span>
+          <h3>Courtyard &amp; Walkway</h3>
+          <p>Jalur pejalan kaki bergaya kota tua untuk konten OOTD.</p>
+          <div class="landmark-meta">Foto estetik &bull; Sepanjang hari</div>
+        </div>
+      </article>
+
+      <article class="landmark-card" data-zone="asia" onclick="openModal('img/IMG_20260707_142703 (1).jpg')">
+        <img src="img/IMG_20260707_142703 (1).jpg" alt="Sunset Lounge & Kuliner">
+        <div class="landmark-body">
+          <span class="landmark-tag">Asia &amp; Sunset</span>
+          <h3>Sunset Lounge &amp; Kuliner</h3>
+          <p>Sudut ngopi dan jajan sore sambil menatap cakrawala.</p>
+          <div class="landmark-meta">Dekat area kuliner &bull; Sore–Malam</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="landmark-cta">
+      <a href="tiket.php" class="btn-primary">Pesan Tiket Masuk Sekarang</a>
+    </div>
+  </section>
+</div>
+
+<script>
+  function openModal(src) {
+    document.getElementById("modalImg").src = src;
+    document.getElementById("imageModal").style.display = "flex";
+  }
+  function closeModal() {
+    document.getElementById("imageModal").style.display = "none";
+  }
+
+  const filterButtons = document.querySelectorAll("#landmarkFilter .filter-btn");
+  const landmarkCards = document.querySelectorAll("#landmarkGrid .landmark-card");
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const zone = btn.dataset.zone;
+
+      filterButtons.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      landmarkCards.forEach((card) => {
+        const match = zone === "all" || card.dataset.zone === zone;
+        card.style.display = match ? "" : "none";
+      });
+    });
+  });
+</script>
+</body>
+</html>

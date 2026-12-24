@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Foto - Pictniq Land</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="main-header">
+    <div class="header-brand">
+      <span>Selamat Datang Di</span>
+      <img src="img/pictniqtitle.png" alt="Pictniq Land" class="brand-title-img">
+    </div>
+    <div class="subtitle">Sensasi Piknik Sambil Keliling Dunia</div>
+  </div>
+
+  <div class="banner" id="bannerArea">
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142144 (1).jpg')">
+      <img class="bg-img crop-atas" src="img/IMG_20260707_142144 (1).jpg" alt="Wisata 1">
+    </div>
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142241 (1).jpg')">
+      <img class="bg-img crop-tengah" src="img/IMG_20260707_142241 (1).jpg" alt="Wisata 2">
+    </div>
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142147 (1).jpg')">
+      <img class="bg-img crop-bawah" src="img/IMG_20260707_142147 (1).jpg" alt="Wisata 3">
+    </div>
+    <img class="banner-logo-img" id="bannerLogo" src="img/pictniqteks.png" alt="Logo Pictniq Land">
+  </div>
+
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImg">
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Beranda</a>
+    <a href="about.html">TENTANG KAMI</a>
+    <a href="landmark.html">LANDMARK DUNIA</a>
+    <a href="tiket.php">TIKET &amp; JAM BUKA</a>
+    <a href="gallery.html" class="active">GALERI FOTO</a>
+  </nav>
+
+  <section class="section-card">
+    <div class="section-header">
+      <span class="section-badge">Dokumentasi</span>
+      <h1>Galeri Foto Pictniq Land</h1>
+      <p>Klik foto mana saja untuk memperbesar. Suasana piknik, spot landmark, dan momen seru pengunjung.</p>
+    </div>
+
+    <div class="landmark-grid">
+      <article class="landmark-card" onclick="openModal('img/IMG_20260707_142241 (1).jpg')">
+        <img src="img/IMG_20260707_142241 (1).jpg" alt="Dokumentasi 1">
+        <div class="landmark-body">
+          <span class="landmark-tag">Spot Utama</span>
+          <h3>Area Piknik &amp; Dekorasi</h3>
+          <p>Suasana taman terbuka dengan latar dekorasi bertema dunia.</p>
+        </div>
+      </article>
+
+      <article class="landmark-card" onclick="openModal('img/IMG_20260707_142433 (1).jpg')">
+        <img src="img/IMG_20260707_142433 (1).jpg" alt="Dokumentasi 2">
+        <div class="landmark-body">
+          <span class="landmark-tag">Landmark</span>
+          <h3>Sudut Landmark Favorit</h3>
+          <p>Spot foto paling sering dipakai pengunjung untuk konten sore.</p>
+        </div>
+      </article>
+
+      <article class="landmark-card" onclick="openModal('img/IMG_20260707_150514.jpg')">
+        <img src="img/IMG_20260707_150514.jpg" alt="Dokumentasi 3">
+        <div class="landmark-body">
+          <span class="landmark-tag">Panorama</span>
+          <h3>Pemandangan Perbukitan</h3>
+          <p>Nuansa terbuka khas Patuk yang cocok buat santai bareng keluarga.</p>
+        </div>
+      </article>
+
+      <article class="landmark-card" onclick="openModal('img/IMG_20260707_142703 (1).jpg')">
+        <img src="img/IMG_20260707_142703 (1).jpg" alt="Dokumentasi 4">
+        <div class="landmark-body">
+          <span class="landmark-tag">Wahana</span>
+          <h3>Jalur &amp; Spot Foto</h3>
+          <p>Akses jalan santai dengan banyak sudut estetik di sepanjang area.</p>
+        </div>
+      </article>
+
+      <article class="landmark-card" onclick="openModal('img/IMG_20260707_142147 (1).jpg')">
+        <img src="img/IMG_20260707_142147 (1).jpg" alt="Dokumentasi 5">
+        <div class="landmark-body">
+          <span class="landmark-tag">Sunset</span>
+          <h3>Suasana Sore Hari</h3>
+          <p>Nuansa hangat menjelang malam sambil menikmati udara sejuk.</p>
+        </div>
+      </article>
+
+      <article class="landmark-card" onclick="openModal('img/IMG_20260707_142144 (1).jpg')">
+        <img src="img/IMG_20260707_142144 (1).jpg" alt="Dokumentasi 6">
+        <div class="landmark-body">
+          <span class="landmark-tag">Keluarga</span>
+          <h3>Halaman Utama Pictniq</h3>
+          <p>Area kumpul rombongan sebelum lanjut keliling spot lainnya.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<script>
+  function openModal(src) {
+    document.getElementById("modalImg").src = src;
+    document.getElementById("imageModal").style.display = "flex";
+  }
+  function closeModal() {
+    document.getElementById("imageModal").style.display = "none";
+  }
+</script>
+</body>
+</html>

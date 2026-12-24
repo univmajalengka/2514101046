@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tentang Kami - Pictniq Land</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="main-header">
+    <div class="header-brand">
+      <span>Selamat Datang Di</span>
+      <img src="img/pictniqtitle.png" alt="Pictniq Land" class="brand-title-img">
+    </div>
+    <div class="subtitle">Sensasi Piknik Sambil Keliling Dunia</div>
+  </div>
+
+  <div class="banner" id="bannerArea">
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142144.jpg')">
+      <img class="bg-img crop-atas" src="img/IMG_20260707_142144.jpg" alt="Wisata 1">
+    </div>
+    <div class="banner-item" onclick="openModal('img/image.png')">
+      <img class="bg-img crop-tengah" src="img/image.png" alt="Wisata 2">
+    </div>
+    <div class="banner-item" onclick="openModal('img/IMG_20260707_142147.jpg')">
+      <img class="bg-img crop-bawah" src="img/IMG_20260707_142147.jpg" alt="Wisata 3">
+    </div>
+    <img class="banner-logo-img" id="bannerLogo" src="img/pictniqteks.png" alt="Logo Pictniq Land">
+  </div>
+
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImg">
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Beranda</a>
+    <a href="about.html" class="active">TENTANG KAMI</a>
+    <a href="landmark.html">LANDMARK DUNIA</a>
+    <a href="tiket.php">TIKET &amp; JAM BUKA</a>
+    <a href="gallery.html">GALERI FOTO</a>
+  </nav>
+
+  <!-- 1. TENTANG KAMI -->
+  <section class="section-card">
+    <div class="section-header">
+      <span class="section-badge">Kenali Lebih Dekat</span>
+      <h1>Tentang Pictniq Land</h1>
+      <p>Destinasi wisata kekinian di perbukitan Patuk, Yogyakarta yang memadukan konsep piknik santai dengan sensasi keliling dunia.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <img src="img/IMG_20260707_142150.jpg" alt="Suasana Pictniq Land">
+      </div>
+      <div class="about-text">
+        <h2>Sensasi Piknik Sambil Keliling Dunia</h2>
+        <p><strong>Pictniq Land</strong> hadir sebagai tempat rekreasi keluarga, pasangan, maupun rombongan anak muda yang ingin menikmati suasana liburan berbeda.</p>
+        <p>Pengunjung bisa berfoto di replika landmark dunia, bersantai di area rumput sintetis dan <em>bean bag</em>, serta menikmati kuliner street food dengan view sunset.</p>
+        <div class="about-stats">
+          <div class="stat-box"><strong>15+</strong><span>Spot Landmark Dunia</span></div>
+          <div class="stat-box"><strong>09.00-21.00</strong><span>Jam Operasional</span></div>
+          <div class="stat-box"><strong>100%</strong><span>Ramah Keluarga</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LOKASI & PETA -->
+  <!-- 2. LOKASI & PETA (MAP BESAR DI KIRI, INFO RAPI DI KANAN) -->
+  <section id="lokasi" class="section-card">
+    <div class="section-header">
+      <span class="section-badge">Lokasi &amp; Rute</span>
+      <h2>Temukan Kami di Patuk, Yogyakarta</h2>
+      <p>Berada di jalur wisata perbukitan Gunungkidul dengan udara sejuk dan akses jalan yang mudah dijangkau motor, mobil, hingga bus rombongan.</p>
+    </div>
+
+    <div class="location-grid">
+   <div class="map-wrap">
+        <iframe
+          title="Peta Lokasi Pictniq Land"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3576.808606608898!2d110.48224477455449!3d-7.842391977923414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a51005ac2a323%3A0xe75c1022146489b5!2sPICTNIQ!5e1!3m2!1sid!2sus!4v1798080722623!5m2!1sid!2sus"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+
+      <div class="location-info">
+        <div class="loc-address-card">
+          <span class="landmark-tag">Alamat Lengkap</span>
+          <h3>Pictniq Land</h3>
+          <p>5F4P+J3M, Jl. Ngoro Ngoro Ombo, Ngandong, Patuk, Kec. Patuk, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta 55862, Indonesia</p>
+        </div>
+
+        <div class="location-points">
+          <div class="loc-item">
+            <strong>Dari Pusat Kota Yogyakarta</strong>
+            <span>Sekitar 35–45 menit berkendara ke arah timur melalui Jl. Wonosari.</span>
+          </div>
+          <div class="loc-item">
+            <strong>Jam Kunjungan Terbaik</strong>
+            <span>Sore hari pukul 15.30 – 18.30 WIB untuk suasana sejuk dan view sunset.</span>
+          </div>
+          <div class="loc-item">
+            <strong>Area Parkir</strong>
+            <span>Tersedia lahan parkir luas untuk kendaraan roda dua, mobil pribadi, dan rombongan.</span>
+          </div>
+        </div>
+
+        <div class="location-actions">
+<a href="https://maps.app.goo.gl/tpQ6zbWGM3ZwhFhs9" target="_blank" rel="noopener noreferrer" class="btn-primary">Buka di Google Maps</a>          <a href="tiket.php" class="btn-secondary">Pesan Tiket</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<script>
+  function openModal(src) {
+    document.getElementById("modalImg").src = src;
+    document.getElementById("imageModal").style.display = "flex";
+  }
+  function closeModal() {
+    document.getElementById("imageModal").style.display = "none";
+  }
+</script>
+</body>
+</html>
