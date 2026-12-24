@@ -5,7 +5,7 @@
   <p>Web wisata &amp; sistem pemesanan tiket berbasis CRUD (HTML, CSS, PHP, MySQL)</p>
   <p>
     <a href="http://depictniqland.ifree.page" target="_blank">
-      <img src="https://img.shields.io/badge/Live%20Website-depictniqland.ifree.page-ff5722?style=for-the-badge" alt="Live Website">
+      <img src="https://img.shields.io/badge/Live%20Website-depictniqland.ifree.page-ff5722?style=for-the-badge" alt="Link Website">
     </a>
     <a href="https://youtu.be/GANTI_LINK_YOUTUBE_KAMU" target="_blank">
       <img src="https://img.shields.io/badge/Dokumentasi-YouTube-cc0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Dokumentasi YouTube">
