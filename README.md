@@ -7,7 +7,7 @@
     <a href="http://depictniqland.ifree.page" target="_blank">
       <img src="https://img.shields.io/badge/Link%20Website-depictniqland.ifree.page-ff5722?style=for-the-badge" alt="Link Website">
     </a>
-    <a href="https://youtu.be/GANTI_LINK_YOUTUBE_KAMU" target="_blank">
+    <a href="https://youtu.be/ANujUDeR6vE?si=PqADj4QvzG1qe8HL" target="_blank">
       <img src="https://img.shields.io/badge/Dokumentasi-YouTube-cc0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video Dokumentasi YouTube">
     </a>
   </p>
